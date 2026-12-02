@@ -1,12 +1,12 @@
 {
-  "version": "1.0.82",
-  "build_number": 182,
-  "commit_sha": "9389900c4d3cbe6a863758f85fb0e55bfb1551a6",
-  "updated_at": "2026-12-02T16:59:17.783024+00:00",
+  "version": "1.0.83",
+  "build_number": 183,
+  "commit_sha": "3ce6ae4eb376132a98906bcde23c9a74c838f570",
+  "updated_at": "2026-12-02T18:21:27.748726+00:00",
   "binary": {
     "url": "https://raw.githubusercontent.com/JustInPaper/neomloader-bin/main/libNeoMLoader.so",
-    "sha256": "4142586ce56a60baca024aa0bcf9fec22d16966f2b5b7a171af69f757899ef59",
-    "size": 9154464
+    "sha256": "e0f85cdeb23ea7ac50b3b5f2451c06e4881740ad4f427e550895c4ab7474f1aa",
+    "size": 9153744
   },
   "libstd": {
     "version": "1.0.2",
@@ -24,9 +24,9 @@
   "apk": {
     "version": "v17.9.8",
     "version_code": 1801,
-    "build_number": 182,
+    "build_number": 183,
     "url": "https://media.githubusercontent.com/media/JustInPaper/neomloader-bin/main/app-arizona-neomloader-patched.apk",
-    "sha256": "63bdbd815390fdcb5dd47b9ad331c334515bd7d1c43f1490b0773efc3d912ac0",
+    "sha256": "b975fb848cf4f50bb5604f085b02fc08b483791078320a8c335e17cf4ef907da",
     "size": 223798796
   }
 }

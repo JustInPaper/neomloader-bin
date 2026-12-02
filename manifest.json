@@ -1,18 +1,18 @@
 {
-  "version": "1.0.80",
-  "build_number": 180,
-  "commit_sha": "9e16798d911e7d15c1f4298c7224a3d810fd6a1f",
-  "updated_at": "2026-12-02T04:10:49.888396+00:00",
+  "version": "1.0.81",
+  "build_number": 181,
+  "commit_sha": "01abed356e318421a168fd615729b2d8f7a646b5",
+  "updated_at": "2026-12-02T15:20:49.864008+00:00",
   "binary": {
     "url": "https://raw.githubusercontent.com/JustInPaper/neomloader-bin/main/libNeoMLoader.so",
-    "sha256": "6f5d898b4e77d604eaf3c93832d75134a8f158ab27a3172751451b6199cd46b1",
-    "size": 11508944
+    "sha256": "d3da2b37d02e552c70bdd7e60cbc62630d35c7e319adccccf0a35b3c5bd1685b",
+    "size": 9154336
   },
   "libstd": {
     "version": "1.0.2",
     "zip_url": "https://github.com/neomloader/libstd/archive/refs/heads/main.zip"
   },
-  "changelog": "fix",
+  "changelog": "fi",
   "apk_rodina": {
     "version": "v17.9.9",
     "version_code": 1800,
@@ -24,9 +24,9 @@
   "apk": {
     "version": "v17.9.8",
     "version_code": 1801,
-    "build_number": 180,
+    "build_number": 181,
     "url": "https://media.githubusercontent.com/media/JustInPaper/neomloader-bin/main/app-arizona-neomloader-patched.apk",
-    "sha256": "3caa419133e38fa1a21ffa672e6b7d7a57ed57aa0466d57d6dce9306ffd2517b",
-    "size": 224290316
+    "sha256": "8c03a946b4e68425f7a5fa7081601203cc00cdcc8c58b4182c47a5e9f4ed1c40",
+    "size": 223798796
   }
 }

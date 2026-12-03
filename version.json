@@ -1,7 +1,7 @@
 {
-  "version": "1.0.83",
-  "build_number": 183,
-  "sha256": "e0f85cdeb23ea7ac50b3b5f2451c06e4881740ad4f427e550895c4ab7474f1aa",
-  "size": 9153744,
-  "updated_at": "2026-12-02T18:21:27.748726+00:00"
+  "version": "1.0.85",
+  "build_number": 185,
+  "sha256": "84e2cb172bfd1aad91f80507daa054e05aecc5586db99274b2048778a274412f",
+  "size": 9163824,
+  "updated_at": "2026-12-03T20:32:39.089584+00:00"
 }
